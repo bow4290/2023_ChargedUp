@@ -33,31 +33,6 @@
         "x": 3.2906223253204807,
         "y": 4.72
       },
-      "nextControl": {
-        "x": 3.2906223253204807,
-        "y": 4.72
-      },
-      "holonomicAngle": 180.0,
-      "isReversal": true,
-      "velOverride": null,
-      "isLocked": false,
-      "isStopPoint": false,
-      "stopEvent": {
-        "names": [],
-        "executionBehavior": "parallel",
-        "waitBehavior": "none",
-        "waitTime": 0
-      }
-    },
-    {
-      "anchorPoint": {
-        "x": 2.068105842372823,
-        "y": 4.758464777593062
-      },
-      "prevControl": {
-        "x": 3.341350146062353,
-        "y": 4.758464777593062
-      },
       "nextControl": null,
       "holonomicAngle": 180.0,
       "isReversal": false,
