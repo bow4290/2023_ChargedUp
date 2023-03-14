@@ -7,8 +7,8 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.8471038209437531,
-        "y": 5.279050205669855
+        "x": 1.9092089295289703,
+        "y": 5.188762946970338
       },
       "holonomicAngle": 180.0,
       "isReversal": false,
@@ -30,18 +30,18 @@
         "y": 4.597865601981204
       },
       "prevControl": {
-        "x": 5.962161641337172,
-        "y": 4.522713201676403
+        "x": 5.908812715194875,
+        "y": 4.585630141746395
       },
       "nextControl": {
-        "x": 6.977978755044458,
-        "y": 4.655237761709084
+        "x": 6.981621605414004,
+        "y": 4.60648537261393
       },
       "holonomicAngle": 180.0,
       "isReversal": false,
       "velOverride": null,
       "isLocked": false,
-      "isStopPoint": true,
+      "isStopPoint": false,
       "stopEvent": {
         "names": [],
         "executionBehavior": "parallel",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "position": 1.030303030303019,
+      "position": 0.99,
       "names": [
         "topCubePreparation"
       ]
